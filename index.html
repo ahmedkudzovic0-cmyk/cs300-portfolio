@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1 class="logo">Your Name</h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro" class="hero">
+            <h2>Web Developer & Problem Solver</h2>
+            <p>Welcome! I build accessible, responsive, and clean web experiences.</p>
+            <a href="#projects" class="btn">See my projects</a>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a student passionate about front-end development. I love turning complex problems into simple, beautiful, and intuitive designs.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Work</h2>
+            <div class="project-grid">
+                <!-- Sample 1 -->
+                <article class="project-card">
+                    <h3>Profile Card Component</h3>
+                    <p>A clean, accessible profile card built with HTML and CSS.</p>
+                    <a href="https://yourusername.github.io/cs300-assignment-1/" target="_blank" class="btn">View Live</a>
+                    <div class="case-study">
+                        <h4>Case Study</h4>
+                        <p><strong>What it was:</strong> A reusable UI component.<br>
+                        <strong>Who for:</strong> A personal profile showcase.<br>
+                        <strong>How:</strong> Used semantic HTML and Flexbox.<br>
+                        <strong>Decision:</strong> Used CSS transitions for a smooth hover effect.<br>
+                        <strong>Checked:</strong> Verified color contrast and keyboard focus.<br>
+                        <strong>Improve:</strong> Add a dark mode toggle next time.</p>
+                    </div>
+                </article>
+
+                <!-- Sample 2 -->
+                <article class="project-card">
+                    <h3>Community Workshop Landing Page</h3>
+                    <p>A mobile-first responsive landing page for a fictional workshop.</p>
+                    <a href="https://yourusername.github.io/cs300-assignment-2/" target="_blank" class="btn">View Live</a>
+                    <div class="case-study">
+                        <h4>Case Study</h4>
+                        <p><strong>What it was:</strong> A responsive event page.<br>
+                        <strong>Who for:</strong> Mobile users looking for session details.<br>
+                        <strong>How:</strong> Built mobile-first, then added CSS Grid.<br>
+                        <strong>Decision:</strong> Used media queries at 600px and 900px.<br>
+                        <strong>Checked:</strong> Dragged from 320px to 1440px with no horizontal scroll.<br>
+                        <strong>Improve:</strong> Add a working contact form.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li><strong>HTML5:</strong> See my Profile Card</li>
+                <li><strong>Responsive CSS:</strong> See my Workshop Page</li>
+                <li><strong>JavaScript:</strong> See the dark mode toggle on this site</li>
+            </ul>
+        </section>
+
+        <section id="resume">
+            <h2>Resume</h2>
+            <p>You can download my full resume <a href="#">here (PDF)</a>.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Let's connect! Reach me on <a href="https://linkedin.com" target="_blank">LinkedIn</a> or <a href="https://github.com" target="_blank">GitHub</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
